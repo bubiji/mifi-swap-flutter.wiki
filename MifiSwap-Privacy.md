@@ -7,4 +7,3 @@ We may change this Privacy Policy from time to time so please check this page oc
 
 It is necessary to share information in order to investigate, prevent, or take action regarding illegal activities, suspected fraud, situations involving potential threats to the physical safety of any person, violations of Terms of Service, or as otherwise required by law.
 We provide such information to third parties who have entered into non-disclosure agreements with us.
-We provide such information t
